@@ -3,7 +3,7 @@ requires = ["setuptools>=42", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "arxiv-paper-mcp"
+name = "iflow-mcp_daheepk_arxiv-paper-mcp"
 version = "0.1.2"
 description = "arXiv 논문 데이터를 Claude AI와 연동하는 MCP 서버"
 readme = "README.md"
